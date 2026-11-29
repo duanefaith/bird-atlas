@@ -6042,5 +6042,531 @@
     }
    ]
   }
+ },
+ "coverage_audit": {
+  "run_id_collection": "20261129_1311",
+  "window": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29"
+  ],
+  "platforms_frozen": true,
+  "frozen_at_beijing": "2026-11-29 19:06:26",
+  "unfinished_or_not_run_is_not_no_birds": true,
+  "empty_vs_site_error": "empty 只用于页面明确无相关结果。小红书 1311 seq1 筛选后塌空是 unfinished，不是 empty。微博 1311 的 8 个 empty 是「抱歉，未找到相关结果。」；本轮微博没有 site_error。今早微博 628 词未开跑全部是 not_run，不是 empty。",
+  "cannot_claim_full_social_coverage": true,
+  "denominators_must_not_be_mixed": "今早小红书/微博计划各 628 词；午轮小红书 644、微博 649。四套分母各自加总，不能把两轮计划数加在一起当一个分母。",
+  "xhs": {
+   "planned": 628,
+   "completed": 5,
+   "empty": 0,
+   "unfinished": 0,
+   "not_run": 623,
+   "blocked": 0,
+   "site_error": 0,
+   "sum_ok": true,
+   "unfinished_query": null,
+   "unfinished_seq": null,
+   "empty_queries": [],
+   "completed_zero_local_posts_not_empty": [
+    {
+     "seq": 2,
+     "query": "上虞滨海围垦区",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 4,
+     "query": "杭州西溪湿地",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    }
+   ],
+   "next_query": "崇明东滩鸟类自然保护区",
+   "next_seq": 6,
+   "collected_at": "2026-11-29 07:51:56",
+   "stop_reason": "xhs_batch2 seq5 reopen done; next is seq6 崇明东滩鸟类自然保护区",
+   "record_status_counts": {
+    "unlocated": 1,
+    "candidate_unanchored_time": 12,
+    "reliable_window": 2
+   },
+   "queries_done": 5,
+   "queries_empty": 0,
+   "queries_unfinished": 0,
+   "queries_not_run": 623,
+   "unique_raw": 15,
+   "run_id": "20261129_0707",
+   "platform": "xhs",
+   "stop": "今早小红书完成 seq1–5（上虞滨海围垦区 鸟/光秃词，杭州西溪湿地 鸟/光秃词，崇明东滩 鸟），batch2 补开 seq5 后在组边界停下。下一词 seq6「崇明东滩鸟类自然保护区」记 not_run，不是 empty，也不是已完成。明早须从 seq6 续跑，不得跳词。不得把含糊东滩并入保护区/湿地公园/外围/北八滧。",
+   "resume_from": {
+    "seq": 6,
+    "query": "崇明东滩鸟类自然保护区"
+   },
+   "sum_total": 628
+  },
+  "weibo": {
+   "planned": 649,
+   "completed": 16,
+   "empty": 8,
+   "unfinished": 0,
+   "not_run": 625,
+   "blocked": 0,
+   "site_error": 0,
+   "sum_ok": true,
+   "unfinished_query": null,
+   "unfinished_seq": null,
+   "empty_queries": [
+    {
+     "seq": 3,
+     "query": "南汇东滩基本农田 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方「以下是您可能感兴趣的微博」为平台推荐（演员胡先煦等娱乐推荐，与检索词无关），不记为检索命中。记 empty。截图：weibo_seq3_nanhui_jiben_nongtian_bird_empty_20261129_1311.png。南汇离散区块，不得与三三农田、魔术林、二号坝、赤峰港、南汇嘴、滴水湖、滩"
+    },
+    {
+     "seq": 4,
+     "query": "南汇东滩--基本农田 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。截图：weibo_seq4_nanhui_dash_jiben_nongtian_bird_empty_20261129_1311.png。不得与三三农田、魔术林、二号坝、赤峰港、南汇嘴、滴水湖、滩涂南北线或海思路基本农田混并。"
+    },
+    {
+     "seq": 11,
+     "query": "浦沿--回龙山 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。截图：weibo_seq11_puyan_huilongshan_bird_empty_20261129_1311.png。不得与浦沿江滩或钱塘其他江滩无证据合并。"
+    },
+    {
+     "seq": 13,
+     "query": "浦沿回龙山 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。截图：weibo_seq13_puyan_huilongshan_bird_empty_20261129_1311.png。不得与浦沿江滩或钱塘其他江滩无证据合并。"
+    },
+    {
+     "seq": 19,
+     "query": "绿水湾湿地 南段 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。南段必须分词检索，不能用主点结果冒充南段已查。截图：weibo_seq19_lvshuiwan_south_bird_empty_20261129_1311.png。"
+    },
+    {
+     "seq": 21,
+     "query": "绿水湾湿地北段 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。北段必须分词检索，不能用主点或南段结果冒充北段已查。截图：weibo_seq21_lvshuiwan_north_bird_empty_20261129_1311.png。"
+    },
+    {
+     "seq": 22,
+     "query": "绿水湾湿地--北段 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。导航曾短暂超时后页面自行完成加载，未刷新、未换路径。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。北段已单独检索，未用主点或南段冒充。截图：weibo_seq22_lvshuiwan_north_dash_bird_empty_20261129_1311.png。"
+    },
+    {
+     "seq": 23,
+     "query": "羡山林场 鸟",
+     "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。不得与邻近山场无证据合并。截图：weibo_seq23_xianshan_linchang_bird_empty_20261129_1311.png。"
+    }
+   ],
+   "completed_zero_local_posts_not_empty": [
+    {
+     "seq": 1,
+     "query": "杭州沿江湿地公园 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 2,
+     "query": "杭州沿江湿地公园",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 5,
+     "query": "南汇 基本农田 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 6,
+     "query": "泰州人民公园 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 8,
+     "query": "漩门湾三期围垦区 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 9,
+     "query": "漩门湾三期围垦区",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 10,
+     "query": "漩门湾三期 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 12,
+     "query": "浦沿--回龙山",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 14,
+     "query": "百花港开放休闲林地 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 15,
+     "query": "百花港开放休闲林地",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 16,
+     "query": "百花港 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 17,
+     "query": "绿水湾湿地 鸟",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 18,
+     "query": "绿水湾",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 20,
+     "query": "绿水湾 南段",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    },
+    {
+     "seq": 24,
+     "query": "羡山林场",
+     "posts_opened": 0,
+     "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+    }
+   ],
+   "next_query": "杭州西溪湿地 鸟",
+   "next_seq": 25,
+   "collected_at": "2026-11-29 14:00:15",
+   "stop_reason": "本批已完成组1–8（seq1–24），在组边界停止。无验证码/操作频繁/418/site_error。微博限制核验已通过。唯一入库帖1条为seq7泰州人民公园秋景（excluded_non_bird），可靠窗内观鸟目击0。小红书本午硬停进度原样保留。下一词为队列组9 seq25「杭州西溪湿地 鸟」（按午轮微博队列原序，不是用户备忘里的塔山森林公园编号）。",
+   "record_status_counts": {
+    "excluded_non_bird": 1
+   },
+   "queries_done": 16,
+   "queries_empty": 8,
+   "queries_unfinished": 0,
+   "queries_not_run": 625,
+   "unique_raw": 1,
+   "run_id": "20261129_1311",
+   "platform": "weibo",
+   "stop": "限制核验通过后，组 1–8（seq1–24）在组边界完成：16 个 completed + 8 个 empty。empty 均为页面明确「抱歉，未找到相关结果。」，不是 site_error。唯一入库帖为泰州人民公园「秋日暖阳」，excluded_non_bird，不是观鸟目击。下一词 seq25「杭州西溪湿地 鸟」，不得重跑已完成或空结果词。",
+   "resume_from": {
+    "seq": 25,
+    "query": "杭州西溪湿地 鸟"
+   },
+   "login_still_valid": true,
+   "site_error_flag": false,
+   "sum_total": 649
+  },
+  "runs": {
+   "xhs_20261129_0707": {
+    "planned": 628,
+    "completed": 5,
+    "empty": 0,
+    "unfinished": 0,
+    "not_run": 623,
+    "blocked": 0,
+    "site_error": 0,
+    "sum_ok": true,
+    "unfinished_query": null,
+    "unfinished_seq": null,
+    "empty_queries": [],
+    "completed_zero_local_posts_not_empty": [
+     {
+      "seq": 2,
+      "query": "上虞滨海围垦区",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 4,
+      "query": "杭州西溪湿地",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     }
+    ],
+    "next_query": "崇明东滩鸟类自然保护区",
+    "next_seq": 6,
+    "collected_at": "2026-11-29 07:51:56",
+    "stop_reason": "xhs_batch2 seq5 reopen done; next is seq6 崇明东滩鸟类自然保护区",
+    "record_status_counts": {
+     "unlocated": 1,
+     "candidate_unanchored_time": 12,
+     "reliable_window": 2
+    },
+    "queries_done": 5,
+    "queries_empty": 0,
+    "queries_unfinished": 0,
+    "queries_not_run": 623,
+    "unique_raw": 15,
+    "run_id": "20261129_0707",
+    "platform": "xhs",
+    "stop": "今早小红书完成 seq1–5（上虞滨海围垦区 鸟/光秃词，杭州西溪湿地 鸟/光秃词，崇明东滩 鸟），batch2 补开 seq5 后在组边界停下。下一词 seq6「崇明东滩鸟类自然保护区」记 not_run，不是 empty，也不是已完成。明早须从 seq6 续跑，不得跳词。不得把含糊东滩并入保护区/湿地公园/外围/北八滧。",
+    "resume_from": {
+     "seq": 6,
+     "query": "崇明东滩鸟类自然保护区"
+    },
+    "sum_total": 628
+   },
+   "weibo_20261129_0707": {
+    "run_id": "20261129_0707",
+    "platform": "weibo",
+    "planned": 628,
+    "completed": 0,
+    "empty": 0,
+    "unfinished": 0,
+    "not_run": 628,
+    "blocked": 0,
+    "site_error": 0,
+    "sum_ok": true,
+    "sum_total": 628,
+    "stop": "今早微博队列未开跑。628 词全部 not_run，不是 empty，不能写成这些点没鸟。",
+    "resume_from": {
+     "seq": 1,
+     "query": "上虞滨海围垦区 鸟"
+    },
+    "unique_raw": 0,
+    "note": "午轮微博用的是另一份 1311 队列（649 词，起点不同），分母不得与今早 628 混加。"
+   },
+   "xhs_20261129_1311": {
+    "planned": 644,
+    "completed": 0,
+    "empty": 0,
+    "unfinished": 1,
+    "not_run": 643,
+    "blocked": 0,
+    "site_error": 0,
+    "sum_ok": true,
+    "unfinished_query": "杭州沿江湿地公园 鸟",
+    "unfinished_seq": 1,
+    "empty_queries": [],
+    "completed_zero_local_posts_not_empty": [],
+    "next_query": "杭州沿江湿地公园 鸟",
+    "next_seq": 1,
+    "collected_at": "2026-11-29 13:34:31",
+    "stop_reason": "seq1 杭州沿江湿地公园 鸟：限制核验已通过，search_result 默认综合曾出现多条普通笔记卡；已打开筛选并选择排序依据「最新」、发布时间不限，按钮变为「已筛选」。切选后出现「没有筛选到相关内容」，按今早做法等待且未点「查看所有内容」，结果未恢复。随后切「图文」「全部」及在同一检索框回车重搜，均只显示「没找到相关内容，换个词试试吧」。期间 edith search/recommend 与 apm-fe/t2 collect 出现 ERR_TIMED_OUT。无 300031/扫码墙/安全验证/操作频繁/稍后重试/登录失效。默认综合首屏已见大量窗外旧帖，但不能把随后的空态假记 empty，也未翻完综合，故 seq1 记 unfinished。立即停止小红书本轮，不刷新、不换路径、不跳下一词。不开始微博。",
+    "record_status_counts": {},
+    "queries_done": null,
+    "queries_empty": 0,
+    "queries_unfinished": 1,
+    "queries_not_run": 643,
+    "unique_raw": 0,
+    "run_id": "20261129_1311",
+    "platform": "xhs",
+    "unfinished_reason": "search_collapsed_after_latest_filter",
+    "stop": "午轮限制核验已通过，但 seq1「杭州沿江湿地公园 鸟」在筛选「最新」后结果塌空，重搜仍空，记 unfinished，不是 empty。立即停搜，未跳下一词。明早续跑本队列前须先现场再核验，不得把今早 0707 通过结论直接沿用，也不得把塌空假记 empty。",
+    "resume_from": {
+     "seq": 1,
+     "query": "杭州沿江湿地公园 鸟",
+     "must_recheck_restriction": true
+    },
+    "screenshot": "/workspace/birdnews/ebird_snapshots/20261129_1311_jiangzhehu/xhs_batch1/xhs_seq1_yanjiang_research_still_empty_20261129_1311.png",
+    "sum_total": 644
+   },
+   "weibo_20261129_1311": {
+    "planned": 649,
+    "completed": 16,
+    "empty": 8,
+    "unfinished": 0,
+    "not_run": 625,
+    "blocked": 0,
+    "site_error": 0,
+    "sum_ok": true,
+    "unfinished_query": null,
+    "unfinished_seq": null,
+    "empty_queries": [
+     {
+      "seq": 3,
+      "query": "南汇东滩基本农田 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方「以下是您可能感兴趣的微博」为平台推荐（演员胡先煦等娱乐推荐，与检索词无关），不记为检索命中。记 empty。截图：weibo_seq3_nanhui_jiben_nongtian_bird_empty_20261129_1311.png。南汇离散区块，不得与三三农田、魔术林、二号坝、赤峰港、南汇嘴、滴水湖、滩"
+     },
+     {
+      "seq": 4,
+      "query": "南汇东滩--基本农田 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。截图：weibo_seq4_nanhui_dash_jiben_nongtian_bird_empty_20261129_1311.png。不得与三三农田、魔术林、二号坝、赤峰港、南汇嘴、滴水湖、滩涂南北线或海思路基本农田混并。"
+     },
+     {
+      "seq": 11,
+      "query": "浦沿--回龙山 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。截图：weibo_seq11_puyan_huilongshan_bird_empty_20261129_1311.png。不得与浦沿江滩或钱塘其他江滩无证据合并。"
+     },
+     {
+      "seq": 13,
+      "query": "浦沿回龙山 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。截图：weibo_seq13_puyan_huilongshan_bird_empty_20261129_1311.png。不得与浦沿江滩或钱塘其他江滩无证据合并。"
+     },
+     {
+      "seq": 19,
+      "query": "绿水湾湿地 南段 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。南段必须分词检索，不能用主点结果冒充南段已查。截图：weibo_seq19_lvshuiwan_south_bird_empty_20261129_1311.png。"
+     },
+     {
+      "seq": 21,
+      "query": "绿水湾湿地北段 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。北段必须分词检索，不能用主点或南段结果冒充北段已查。截图：weibo_seq21_lvshuiwan_north_bird_empty_20261129_1311.png。"
+     },
+     {
+      "seq": 22,
+      "query": "绿水湾湿地--北段 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。导航曾短暂超时后页面自行完成加载，未刷新、未换路径。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。北段已单独检索，未用主点或南段冒充。截图：weibo_seq22_lvshuiwan_north_dash_bird_empty_20261129_1311.png。"
+     },
+     {
+      "seq": 23,
+      "query": "羡山林场 鸟",
+      "note": "直接打开实时 URL，实时 tab 为当前。结果区明确显示「抱歉，未找到相关结果。」下方为平台推荐娱乐微博，不记为检索命中。记 empty。不得与邻近山场无证据合并。截图：weibo_seq23_xianshan_linchang_bird_empty_20261129_1311.png。"
+     }
+    ],
+    "completed_zero_local_posts_not_empty": [
+     {
+      "seq": 1,
+      "query": "杭州沿江湿地公园 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 2,
+      "query": "杭州沿江湿地公园",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 5,
+      "query": "南汇 基本农田 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 6,
+      "query": "泰州人民公园 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 8,
+      "query": "漩门湾三期围垦区 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 9,
+      "query": "漩门湾三期围垦区",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 10,
+      "query": "漩门湾三期 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 12,
+      "query": "浦沿--回龙山",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 14,
+      "query": "百花港开放休闲林地 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 15,
+      "query": "百花港开放休闲林地",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 16,
+      "query": "百花港 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 17,
+      "query": "绿水湾湿地 鸟",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 18,
+      "query": "绿水湾",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 20,
+      "query": "绿水湾 南段",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     },
+     {
+      "seq": 24,
+      "query": "羡山林场",
+      "posts_opened": 0,
+      "note": "窗内无本地点新开观鸟帖或已到窗边界，completed 不是 empty，不是漏盘"
+     }
+    ],
+    "next_query": "杭州西溪湿地 鸟",
+    "next_seq": 25,
+    "collected_at": "2026-11-29 14:00:15",
+    "stop_reason": "本批已完成组1–8（seq1–24），在组边界停止。无验证码/操作频繁/418/site_error。微博限制核验已通过。唯一入库帖1条为seq7泰州人民公园秋景（excluded_non_bird），可靠窗内观鸟目击0。小红书本午硬停进度原样保留。下一词为队列组9 seq25「杭州西溪湿地 鸟」（按午轮微博队列原序，不是用户备忘里的塔山森林公园编号）。",
+    "record_status_counts": {
+     "excluded_non_bird": 1
+    },
+    "queries_done": 16,
+    "queries_empty": 8,
+    "queries_unfinished": 0,
+    "queries_not_run": 625,
+    "unique_raw": 1,
+    "run_id": "20261129_1311",
+    "platform": "weibo",
+    "stop": "限制核验通过后，组 1–8（seq1–24）在组边界完成：16 个 completed + 8 个 empty。empty 均为页面明确「抱歉，未找到相关结果。」，不是 site_error。唯一入库帖为泰州人民公园「秋日暖阳」，excluded_non_bird，不是观鸟目击。下一词 seq25「杭州西溪湿地 鸟」，不得重跑已完成或空结果词。",
+    "resume_from": {
+     "seq": 25,
+     "query": "杭州西溪湿地 鸟"
+    },
+    "login_still_valid": true,
+    "site_error_flag": false,
+    "sum_total": 649
+   }
+  },
+  "checkpoint_phase": {
+   "20261129_0707": "xhs_batch2_seq5_reopen_done_next_seq6",
+   "20261129_1311": "weibo_batch1_done_groups_1_8"
+  },
+  "resume_tomorrow_0700": {
+   "xhs_0707": "从 seq6「崇明东滩鸟类自然保护区」续，不得跳词",
+   "xhs_1311": "须先现场再核验，再从 seq1「杭州沿江湿地公园 鸟」续，不得把塌空记 empty",
+   "weibo_1311": "从 seq25「杭州西溪湿地 鸟」续，不得重跑已完成或空结果词",
+   "weibo_0707": "今早队列仍全部 not_run；若明早以例行新队列为准，不得把 0707 未跑冒充已查"
+  },
+  "notes": [
+   "本轮社交未查全，不能当成这些点没鸟。",
+   "not_run / unfinished / blocked / site_error 都不是 empty，也不是无鸟。",
+   "11-26 记录滚出不是永久消失。",
+   "含糊崇明东滩/东滩不得并入保护区、湿地公园、外围或北八滧。"
+  ]
+ },
+ "omitted_reason_zh": {
+  "no_show_no_watch_below_min": "近窗有清单但无亮点/关注种且低于展示阈值",
+  "no_visible_typed_row": "无可见分类行（未形成可展示鸟种行）",
+  "hot_below_min": "热点但低于展示阈值"
  }
 }
