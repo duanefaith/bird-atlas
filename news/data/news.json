@@ -1130,5 +1130,63 @@
     }
    ]
   }
+ },
+ "coverage_audit": {
+  "run_id": "20261203_1335",
+  "window": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "generated_at_beijing": "2026-12-03 13:36:16",
+  "core_queue_size": 114,
+  "cannot_claim_full_social_coverage": true,
+  "empty_vs_site_error": "empty 只用于页面明确「抱歉，未找到相关结果。」。微博 seq6–7「绿水湾湿地 南段 鸟」「绿水湾湿地北段 鸟」是 empty。微博 seq10「北湖草荡 小湾兜 鸟」实时页仅页头/标签/热搜、无普通卡也无「未找到」，是 site_error / unfinished，不是 empty。小红书 12 个 unfinished 是已筛选但无法确认最新序，不是 empty，也不是平台硬停原因；硬停是 seq47 扫码墙。",
+  "notes": [
+   "本轮社交未查全，不能当成这些点没鸟。",
+   "not_run / unfinished / blocked / site_error 都不是 empty，也不是无鸟。",
+   "小红书与微博进度分开，不能把一边已搜写成另一边已搜。",
+   "核心词表 114 词，两平台相同。13:00 续跑同一轮，未另起整队。"
+  ],
+  "runs": {
+   "xhs_20261203_0705": {
+    "platform": "xhs",
+    "queue_size": 114,
+    "completed": 34,
+    "empty": 0,
+    "unfinished": 12,
+    "not_run": 68,
+    "equivalent": 0,
+    "blocked": 1,
+    "site_error": 0,
+    "raw_posts": 106,
+    "stop_reason": "seq47「东凌 通州湾 鸟」从已登录 explore 再搜触发账户安全扫码墙（website-login/captcha, verifyType=124）。未刷新、未换路径、未跳词。seq47 仍是 not_run，不得标 already_searched。12 个 unfinished 主要是已筛选但无法确认最新序，宣布搜完前本应再试，因硬停未再试。",
+    "next": "东凌 通州湾 鸟",
+    "next_seq": 47,
+    "totals_check": 114
+   },
+   "weibo_20261203_0705": {
+    "platform": "weibo",
+    "queue_size": 114,
+    "completed": 7,
+    "empty": 2,
+    "unfinished": 1,
+    "not_run": 104,
+    "equivalent": 0,
+    "blocked": 0,
+    "site_error": 1,
+    "raw_posts": 1,
+    "restriction_check_pm": "2026-12-03 13:10 现场核验通过，未沿用今早 07:18 结论。核验词「杭州西湖 鸟」只做门禁，未记入队列。",
+    "stop_reason": "seq10「北湖草荡 小湾兜 鸟」实时结果区仅页头/标签/热搜，无普通卡，也无「抱歉，未找到相关结果。」，记 unfinished / site_error，立即停止剩余微博，未刷新、未换路径，不得记 empty。seq11–114 未跑。唯一入库帖为杭州网北湖草荡观鸟大赛，观察日 11月28–29日，窗外排除。",
+    "next": "北湖草荡 小湾兜 鸟",
+    "next_seq": 10,
+    "totals_check": 114
+   }
+  }
+ },
+ "omitted_reason_zh": {
+  "no_show_no_watch_below_min": "近窗有清单但无亮点/关注种且低于展示阈值",
+  "no_visible_typed_row": "无可见分类行（未形成可展示鸟种行）",
+  "hot_below_min": "热点但低于展示阈值"
  }
 }
