@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-13 13:19 (UTC+8)",
- "source_digest": "digest_20261213_1318.json",
+ "generated_at": "2026-12-14 07:19 (UTC+8)",
+ "source_digest": "digest_20261214_0718.json",
  "days": 3,
  "window": [
-  "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "counts": {
-  "places": 39,
-  "rows": 147,
-  "new": 26,
+  "places": 37,
+  "rows": 137,
+  "new": 4,
   "by_province": {
-   "上海": 18,
+   "上海": 17,
    "江苏": 8,
-   "浙江": 13
+   "浙江": 12
   },
   "by_type": {
-   "图鉴没有·稀有": 6,
-   "国一": 15,
-   "国二": 48,
+   "图鉴没有·稀有": 4,
+   "国一": 11,
+   "国二": 43,
    "猛禽迁徙": 2,
-   "其他稀有": 78,
-   "图鉴没有·常见": 155
+   "其他稀有": 79,
+   "图鉴没有·常见": 154
   }
  },
  "places": [
@@ -42,21 +42,6 @@
    "spots": []
   },
   {
-   "id": "pd402bd8b",
-   "name": "崇明东滩鸟类自然保护区",
-   "type": "rare",
-   "pending": false,
-   "glat": 31.493112,
-   "glng": 121.968925,
-   "is_new": false,
-   "top": [
-    "大红鹳",
-    "东方白鹳",
-    "黑嘴鸥"
-   ],
-   "spots": []
-  },
-  {
    "id": "pa6c3f614",
    "name": "世纪公园",
    "type": "rare",
@@ -66,8 +51,7 @@
    "is_new": false,
    "top": [
     "赤胸鸫",
-    "普通鵟",
-    "暗绿绣眼鸟"
+    "斑鸫"
    ],
    "spots": []
   },
@@ -91,7 +75,7 @@
    "pending": false,
    "glat": 31.467353,
    "glng": 121.922004,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "东方白鹳",
     "黑脸琵鹭",
@@ -106,11 +90,26 @@
    "pending": false,
    "glat": 30.916105,
    "glng": 121.981607,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "黑脸琵鹭",
-    "黑嘴鸥",
-    "云雀"
+    "普通鵟",
+    "白尾鹞"
+   ],
+   "spots": []
+  },
+  {
+   "id": "pd402bd8b",
+   "name": "崇明东滩鸟类自然保护区",
+   "type": "g1",
+   "pending": false,
+   "glat": 31.493112,
+   "glng": 121.968925,
+   "is_new": true,
+   "top": [
+    "东方白鹳",
+    "白头鹤",
+    "黑脸琵鹭"
    ],
    "spots": []
   },
@@ -136,11 +135,11 @@
    "pending": false,
    "glat": 30.722959,
    "glng": 121.374594,
-   "is_new": true,
+   "is_new": false,
    "top": [
-    "短耳鸮",
     "游隼",
-    "云雀"
+    "白尾鹞",
+    "短耳鸮"
    ],
    "spots": []
   },
@@ -151,7 +150,7 @@
    "pending": false,
    "glat": 31.179763,
    "glng": 121.48432,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "鹗",
     "小䴙䴘",
@@ -166,23 +165,10 @@
    "pending": false,
    "glat": 31.083565,
    "glng": 121.228394,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "普通鵟",
     "雀鹰"
-   ],
-   "spots": []
-  },
-  {
-   "id": "p81230d4c",
-   "name": "个人坐标点",
-   "type": "g2",
-   "pending": false,
-   "glat": 31.219546,
-   "glng": 121.442241,
-   "is_new": false,
-   "top": [
-    "游隼"
    ],
    "spots": []
   },
@@ -200,15 +186,17 @@
    "spots": []
   },
   {
-   "id": "p3c4c86d3",
-   "name": "曹路基本农田",
-   "type": "g2",
+   "id": "p28114b57",
+   "name": "上海科技大学",
+   "type": "other",
    "pending": false,
-   "glat": 31.274669,
-   "glng": 121.711704,
+   "glat": 31.174818,
+   "glng": 121.598071,
    "is_new": false,
    "top": [
-    "云雀"
+    "黑领椋鸟",
+    "暗绿绣眼鸟",
+    "小䴙䴘"
    ],
    "spots": []
   },
@@ -227,6 +215,20 @@
    "spots": []
   },
   {
+   "id": "p08f3dc36",
+   "name": "星愿公园",
+   "type": "other",
+   "pending": false,
+   "glat": 31.136847,
+   "glng": 121.670645,
+   "is_new": false,
+   "top": [
+    "小䴙䴘",
+    "白骨顶"
+   ],
+   "spots": []
+  },
+  {
    "id": "p83a6212d",
    "name": "云天湖公园",
    "type": "other",
@@ -240,19 +242,6 @@
    "spots": []
   },
   {
-   "id": "p28114b57",
-   "name": "上海科技大学",
-   "type": "hot",
-   "pending": true,
-   "glat": 31.174818,
-   "glng": 121.598071,
-   "is_new": false,
-   "top": [
-    "25 种"
-   ],
-   "spots": []
-  },
-  {
    "id": "pc69702ff",
    "name": "中山公园",
    "type": "hot",
@@ -261,7 +250,7 @@
    "glng": 121.424708,
    "is_new": false,
    "top": [
-    "13 种"
+    "9 种"
    ],
    "spots": []
   },
@@ -275,21 +264,6 @@
    "is_new": false,
    "top": [
     "1 种"
-   ],
-   "spots": []
-  },
-  {
-   "id": "pd967036f",
-   "name": "京江路, 镇江市",
-   "type": "g1",
-   "pending": false,
-   "glat": 32.240888,
-   "glng": 119.47032,
-   "is_new": false,
-   "top": [
-    "青头潜鸭",
-    "普通鵟",
-    "黑鸢"
    ],
    "spots": []
   },
@@ -308,28 +282,28 @@
    "spots": []
   },
   {
-   "id": "pe1ec3333",
-   "name": "高淳老街",
-   "type": "g1",
-   "pending": false,
-   "glat": 31.317189,
-   "glng": 118.8693,
-   "is_new": false,
-   "top": [
-    "东方白鹳"
-   ],
-   "spots": []
-  },
-  {
    "id": "p3a1ab670",
    "name": "聚宝山公园",
    "type": "g2",
    "pending": false,
    "glat": 32.101436,
    "glng": 118.880725,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "黑鸢"
+   ],
+   "spots": []
+  },
+  {
+   "id": "p29e2d3fb",
+   "name": "九里圩",
+   "type": "g2",
+   "pending": false,
+   "glat": 31.192288,
+   "glng": 120.733771,
+   "is_new": false,
+   "top": [
+    "白尾鹞"
    ],
    "spots": []
   },
@@ -340,7 +314,7 @@
    "pending": false,
    "glat": 31.338699,
    "glng": 120.777523,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "普通鵟"
    ],
@@ -353,7 +327,7 @@
    "pending": false,
    "glat": 32.188102,
    "glng": 118.994375,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "凤头麦鸡",
     "扇尾沙锥",
@@ -362,43 +336,41 @@
    "spots": []
   },
   {
-   "id": "pcb9c0b27",
-   "name": "泰州人民公园",
+   "id": "pcd161ea1",
+   "name": "阿卡迪亚2区",
    "type": "other",
-   "pending": true,
-   "glat": 32.4578,
-   "glng": 119.927181,
-   "is_new": false,
-   "top": [
-    "黑喉红尾鸲"
-   ],
-   "spots": []
-  },
-  {
-   "id": "pc4dbc0d5",
-   "name": "南京中山植物园",
-   "type": "hot",
-   "pending": true,
-   "glat": 32.050576,
-   "glng": 118.839327,
-   "is_new": false,
-   "top": [
-    "20 种"
-   ],
-   "spots": []
-  },
-  {
-   "id": "pdd2449f4",
-   "name": "清凉峰国家级自然保护区",
-   "type": "rare",
    "pending": false,
-   "glat": 30.107707,
-   "glng": 118.944555,
+   "glat": 31.373351,
+   "glng": 120.735272,
    "is_new": true,
    "top": [
-    "棕腹啄木鸟",
-    "白颈长尾雉",
-    "勺鸡"
+    "白鹡鸰"
+   ],
+   "spots": []
+  },
+  {
+   "id": "p3283de18",
+   "name": "白鹭园",
+   "type": "hot",
+   "pending": true,
+   "glat": 31.270236,
+   "glng": 120.724577,
+   "is_new": false,
+   "top": [
+    "18 种"
+   ],
+   "spots": []
+  },
+  {
+   "id": "p19f21545",
+   "name": "川水湾湿地",
+   "type": "hot",
+   "pending": true,
+   "glat": 32.958115,
+   "glng": 120.908768,
+   "is_new": false,
+   "top": [
+    "6 种"
    ],
    "spots": []
   },
@@ -409,9 +381,11 @@
    "pending": false,
    "glat": 29.982333,
    "glng": 121.712824,
-   "is_new": false,
+   "is_new": true,
    "top": [
-    "大红鹳"
+    "大红鹳",
+    "琵嘴鸭",
+    "绿翅鸭"
    ],
    "spots": []
   },
@@ -422,25 +396,10 @@
    "pending": false,
    "glat": 30.080805,
    "glng": 120.106486,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "黑脸琵鹭",
     "游隼"
-   ],
-   "spots": []
-  },
-  {
-   "id": "pe799cad5",
-   "name": "新涨沙",
-   "type": "g2",
-   "pending": false,
-   "glat": 30.091724,
-   "glng": 120.174417,
-   "is_new": true,
-   "top": [
-    "鸿雁",
-    "斑文鸟",
-    "水鹨"
    ],
    "spots": []
   },
@@ -454,23 +413,38 @@
    "is_new": false,
    "top": [
     "小天鹅",
-    "游隼",
-    "蓝喉歌鸲"
+    "鸿雁",
+    "黑鸢"
    ],
    "spots": []
   },
   {
-   "id": "p8158e3f9",
-   "name": "西山漾",
+   "id": "pdd2449f4",
+   "name": "清凉峰国家级自然保护区",
    "type": "g2",
    "pending": false,
-   "glat": 30.860436,
-   "glng": 120.176338,
+   "glat": 30.107707,
+   "glng": 118.944555,
    "is_new": false,
    "top": [
-    "普通鵟",
-    "小䴙䴘",
-    "斑鸫"
+    "勺鸡",
+    "白鹇",
+    "淡眉雀鹛"
+   ],
+   "spots": []
+  },
+  {
+   "id": "pe799cad5",
+   "name": "新涨沙",
+   "type": "g2",
+   "pending": false,
+   "glat": 30.091724,
+   "glng": 120.174417,
+   "is_new": false,
+   "top": [
+    "鸿雁",
+    "白骨顶",
+    "绿翅鸭"
    ],
    "spots": []
   },
@@ -481,24 +455,10 @@
    "pending": false,
    "glat": 29.538757,
    "glng": 118.883626,
-   "is_new": true,
+   "is_new": false,
    "top": [
     "黑鸢",
     "白鹇"
-   ],
-   "spots": []
-  },
-  {
-   "id": "p2dad7c32",
-   "name": "萧山区北部",
-   "type": "g2",
-   "pending": false,
-   "glat": 30.243626,
-   "glng": 120.295437,
-   "is_new": true,
-   "top": [
-    "小天鹅",
-    "鸿雁"
    ],
    "spots": []
   },
@@ -517,28 +477,41 @@
    "spots": []
   },
   {
+   "id": "p257ddf9e",
+   "name": "龙港滨海围垦区",
+   "type": "g2",
+   "pending": false,
+   "glat": 27.538492,
+   "glng": 120.645452,
+   "is_new": false,
+   "top": [
+    "鸿雁"
+   ],
+   "spots": []
+  },
+  {
+   "id": "p8158e3f9",
+   "name": "西山漾",
+   "type": "g2",
+   "pending": false,
+   "glat": 30.860436,
+   "glng": 120.176338,
+   "is_new": false,
+   "top": [
+    "普通鵟"
+   ],
+   "spots": []
+  },
+  {
    "id": "pb500d89a",
    "name": "衢江汤瓶洲段",
    "type": "g2",
    "pending": false,
    "glat": 29.123415,
    "glng": 119.384423,
-   "is_new": true,
-   "top": [
-    "白额雁"
-   ],
-   "spots": []
-  },
-  {
-   "id": "p24b345d0",
-   "name": "Yan Village",
-   "type": "g2",
-   "pending": false,
-   "glat": 29.552593,
-   "glng": 118.857069,
    "is_new": false,
    "top": [
-    "黑鸢"
+    "白额雁"
    ],
    "spots": []
   },
@@ -558,20 +531,20 @@
    "spots": []
   },
   {
-   "id": "p489edcc8",
-   "name": "九龙山国家森林公园",
+   "id": "pb1f346ec",
+   "name": "浙江大学紫金港校区",
    "type": "hot",
    "pending": true,
-   "glat": 30.594387,
-   "glng": 121.09657,
+   "glat": 30.298285,
+   "glng": 120.087504,
    "is_new": false,
    "top": [
-    "11 种"
+    "12 种"
    ],
    "spots": []
   }
  ],
- "ui_updated_at": "2026-12-13 13:19 (UTC+8)",
+ "ui_updated_at": "2026-12-14 07:19 (UTC+8)",
  "undated_clues": [],
  "excluded_social": [],
  "clues_contract": {
@@ -593,192 +566,27 @@
  },
  "omitted": {
   "CN-32": {
-   "places": 21,
+   "places": 8,
    "not_in_atlas": [
-    "小䴙䴘",
-    "白骨顶",
-    "斑鸫",
-    "扇尾沙锥",
     "红嘴鸥",
-    "银喉长尾山雀",
-    "赤膀鸭",
-    "织女银鸥",
-    "黑领椋鸟",
-    "黄眉柳莺",
-    "黄腹山雀",
-    "灰鹡鸰",
-    "琵嘴鸭",
-    "绿翅鸭",
-    "白胸苦恶鸟",
-    "鹤鹬",
-    "青脚滨鹬",
-    "池鹭",
-    "中华攀雀",
-    "小鹀",
-    "蒙古银鸥",
+    "白骨顶",
     "丘鹬",
     "环颈雉",
-    "鹌鹑",
-    "黄眉鹀",
-    "凤头麦鸡",
-    "黑天鹅",
-    "赤麻鸭",
-    "红耳鹎",
+    "小䴙䴘",
+    "银喉长尾山雀",
+    "灰鹡鸰",
+    "扇尾沙锥",
+    "黑领椋鸟",
+    "蒙古银鸥",
     "暗绿绣眼鸟",
-    "短嘴豆雁",
-    "罗纹鸭",
-    "赤颈鸭"
+    "斑鸫",
+    "黄雀"
    ],
    "place_list": [
     {
-     "name": "独墅湖生态公园",
-     "key": "P:CN-32:独墅湖生态",
-     "n_cl": 2,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L33441763",
-      "L40119229"
-     ]
-    },
-    {
-     "name": "高淳濑渚公园",
-     "key": "P:CN-32:高淳濑渚",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L61230783"
-     ]
-    },
-    {
-     "name": "Xingtang St across from Olympic Center, SIP, Suzhou",
-     "key": "P:CN-32:Xingtang St across from Olympic Center, SIP, Suzhou",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L53460913"
-     ]
-    },
-    {
-     "name": "白塘生态植物园",
-     "key": "P:CN-32:白塘生态植物园",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L13265445"
-     ]
-    },
-    {
-     "name": "瘦西湖",
-     "key": "P:CN-32:瘦西湖",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L6142510"
-     ]
-    },
-    {
-     "name": "22号 浦口大道, 南京市, 江苏省",
-     "key": "P:CN-32:22号 浦口大道, 南京市, 江苏省",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L60125557"
-     ]
-    },
-    {
-     "name": "燕雀湖",
-     "key": "P:CN-32:燕雀湖",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L75862678"
-     ]
-    },
-    {
-     "name": "澄湖",
-     "key": "P:CN-32:澄湖",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L36350012"
-     ]
-    },
-    {
-     "name": "北王家荡",
-     "key": "P:CN-32:北王家荡",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L39938860"
-     ]
-    },
-    {
-     "name": "Engushan Park",
-     "key": "P:CN-32:Engushan Park",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L75775610"
-     ]
-    },
-    {
-     "name": "津梁街大草坪",
-     "key": "P:CN-32:津梁街大草坪",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L35340961"
-     ]
-    },
-    {
-     "name": "西交利物浦大学北校区",
-     "key": "P:CN-32:西交利物浦大学北校区",
-     "n_cl": 2,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L26495822"
-     ]
-    },
-    {
      "name": "新发路新昌路绿地",
      "key": "P:CN-32:新发路新昌路绿地",
-     "n_cl": 2,
+     "n_cl": 1,
      "n_posts": 0,
      "hot": true,
      "social_only": false,
@@ -800,64 +608,15 @@
      ]
     },
     {
-     "name": "Riverside by Dongfang Avenue",
-     "key": "P:CN-32:Riverside by Dongfang Avenue",
-     "n_cl": 2,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80460700",
-      "L80461245"
-     ]
-    },
-    {
-     "name": "野鹿荡",
-     "key": "P:CN-32:野鹿荡",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80464280"
-     ]
-    },
-    {
-     "name": "书影街公园",
-     "key": "P:CN-32:书影街",
+     "name": "高邮湖滩郊野公园",
+     "key": "P:CN-32:高邮湖滩郊野",
      "n_cl": 1,
      "n_posts": 0,
      "hot": true,
      "social_only": false,
      "reason": "hot_below_min",
      "loc_ids": [
-      "L26346627"
-     ]
-    },
-    {
-     "name": "漕湖",
-     "key": "P:CN-32:漕湖",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80504567"
-     ]
-    },
-    {
-     "name": "Land-sea Apt.s, SIP, Suzhou",
-     "key": "P:CN-32:Land-sea Apt.s, SIP, Suzhou",
-     "n_cl": 4,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L46635013"
+      "L56724383"
      ]
     },
     {
@@ -873,15 +632,51 @@
      ]
     },
     {
-     "name": "白旄湾",
-     "key": "P:CN-32:白旄湾",
+     "name": "汤北路",
+     "key": "P:CN-32:汤北路",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": false,
+     "social_only": false,
+     "reason": "no_show_no_watch_below_min",
+     "loc_ids": [
+      "L80523345"
+     ]
+    },
+    {
+     "name": "泰州人民公园",
+     "key": "P:CN-32:泰州人民",
      "n_cl": 1,
      "n_posts": 0,
      "hot": true,
      "social_only": false,
      "reason": "hot_below_min",
      "loc_ids": [
-      "L39934762"
+      "L39840602"
+     ]
+    },
+    {
+     "name": "漕湖",
+     "key": "P:CN-32:漕湖",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": false,
+     "social_only": false,
+     "reason": "no_show_no_watch_below_min",
+     "loc_ids": [
+      "L80504567"
+     ]
+    },
+    {
+     "name": "北王家荡",
+     "key": "P:CN-32:北王家荡",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": true,
+     "social_only": false,
+     "reason": "hot_below_min",
+     "loc_ids": [
+      "L39938860"
      ]
     }
    ]
@@ -890,38 +685,35 @@
    "places": 13,
    "not_in_atlas": [
     "小䴙䴘",
-    "环颈雉",
+    "绿翅短脚鹎",
     "罗纹鸭",
-    "绿翅鸭",
+    "环颈雉",
     "扇尾沙锥",
     "牛背鹭",
-    "赤颈鸭",
-    "蒙古银鸥",
+    "白冠燕尾",
+    "黄腹山鹪莺",
+    "绿翅鸭",
     "白骨顶",
     "赤胸鸫",
     "斑鸫",
-    "绿翅短脚鹎",
-    "白冠燕尾",
-    "黄腹山鹪莺",
-    "凤头麦鸡",
-    "灰喉山椒鸟",
+    "赤颈鸭",
+    "蒙古银鸥",
+    "松鸦",
+    "黄腹山雀",
     "暗绿绣眼鸟",
-    "短嘴豆雁",
-    "赤麻鸭",
-    "家八哥"
+    "褐河乌"
    ],
    "place_list": [
     {
-     "name": "Suichang, Lishui",
-     "key": "P:CN-33:Suichang, Lishui",
-     "n_cl": 2,
+     "name": "Wucheng, Jinhua",
+     "key": "P:CN-33:Wucheng, Jinhua",
+     "n_cl": 1,
      "n_posts": 0,
      "hot": false,
      "social_only": false,
      "reason": "no_show_no_watch_below_min",
      "loc_ids": [
-      "L80441570",
-      "L80489476"
+      "L80524112"
      ]
     },
     {
@@ -937,51 +729,16 @@
      ]
     },
     {
-     "name": "浦沿江滩",
-     "key": "P:CN-33:浦沿江滩",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L13032985"
-     ]
-    },
-    {
-     "name": "龙港滨海围垦区",
-     "key": "P:CN-33:龙港滨海围垦区",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L13350347"
-     ]
-    },
-    {
-     "name": "秦山",
-     "key": "P:CN-33:秦山",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L17075546"
-     ]
-    },
-    {
-     "name": "欧美金融城公园",
-     "key": "P:CN-33:欧美金融城",
-     "n_cl": 1,
+     "name": "Suichang, Lishui",
+     "key": "P:CN-33:Suichang, Lishui",
+     "n_cl": 2,
      "n_posts": 0,
      "hot": false,
      "social_only": false,
      "reason": "no_show_no_watch_below_min",
      "loc_ids": [
-      "L79233667"
+      "L80441570",
+      "L80489476"
      ]
     },
     {
@@ -1009,42 +766,6 @@
      ]
     },
     {
-     "name": "38号 清谷路, 杭州市, 浙江省",
-     "key": "P:CN-33:38号 清谷路, 杭州市, 浙江省",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L74309563"
-     ]
-    },
-    {
-     "name": "顺坝垦区",
-     "key": "P:CN-33:顺坝垦区",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L38992818"
-     ]
-    },
-    {
-     "name": "Suichang backyard",
-     "key": "P:CN-33:Suichang backyard",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L75194313"
-     ]
-    },
-    {
      "name": "衢江裘家村段",
      "key": "P:CN-33:衢江裘家村段",
      "n_cl": 1,
@@ -1057,54 +778,115 @@
      ]
     },
     {
-     "name": "普陀",
-     "key": "P:CN-33:普陀",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L30045296"
-     ]
-    }
-   ]
-  },
-  "CN-31": {
-   "places": 17,
-   "not_in_atlas": [
-    "小䴙䴘",
-    "暗绿绣眼鸟",
-    "白骨顶",
-    "grywag1",
-    "斑鸫",
-    "黑领椋鸟",
-    "灰鹡鸰",
-    "银喉长尾山雀"
-   ],
-   "place_list": [
-    {
-     "name": "佘山月湖山庄, 上海市",
-     "key": "P:CN-31:佘山月湖山庄, 上海市",
+     "name": "保俶路43号",
+     "key": "P:CN-33:保俶路43号",
      "n_cl": 1,
      "n_posts": 0,
      "hot": false,
      "social_only": false,
      "reason": "no_show_no_watch_below_min",
      "loc_ids": [
-      "L79650034"
+      "L80528663"
      ]
     },
     {
-     "name": "横沔公园",
-     "key": "P:CN-31:横沔",
+     "name": "38号 清谷路, 杭州市, 浙江省",
+     "key": "P:CN-33:38号 清谷路, 杭州市, 浙江省",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": false,
+     "social_only": false,
+     "reason": "no_show_no_watch_below_min",
+     "loc_ids": [
+      "L74309563"
+     ]
+    },
+    {
+     "name": "秦山",
+     "key": "P:CN-33:秦山",
      "n_cl": 1,
      "n_posts": 0,
      "hot": true,
      "social_only": false,
      "reason": "hot_below_min",
      "loc_ids": [
-      "L57002582"
+      "L17075546"
+     ]
+    },
+    {
+     "name": "浦沿江滩",
+     "key": "P:CN-33:浦沿江滩",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": true,
+     "social_only": false,
+     "reason": "hot_below_min",
+     "loc_ids": [
+      "L13032985"
+     ]
+    },
+    {
+     "name": "天台山",
+     "key": "P:CN-33:天台山",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": true,
+     "social_only": false,
+     "reason": "hot_below_min",
+     "loc_ids": [
+      "L41862122"
+     ]
+    },
+    {
+     "name": "欧美金融城公园",
+     "key": "P:CN-33:欧美金融城",
+     "n_cl": 2,
+     "n_posts": 0,
+     "hot": false,
+     "social_only": false,
+     "reason": "no_show_no_watch_below_min",
+     "loc_ids": [
+      "L79233667"
+     ]
+    },
+    {
+     "name": "Jiangshan",
+     "key": "P:CN-33:Jiangshan",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": false,
+     "social_only": false,
+     "reason": "no_show_no_watch_below_min",
+     "loc_ids": [
+      "L80524313"
+     ]
+    }
+   ]
+  },
+  "CN-31": {
+   "places": 12,
+   "not_in_atlas": [
+    "小䴙䴘",
+    "斑鸫",
+    "鹊鸭",
+    "暗绿绣眼鸟",
+    "grywag1",
+    "白骨顶",
+    "黑领椋鸟",
+    "蒙古银鸥",
+    "银喉长尾山雀"
+   ],
+   "place_list": [
+    {
+     "name": "静安公园",
+     "key": "P:CN-31:静安",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": true,
+     "social_only": false,
+     "reason": "hot_below_min",
+     "loc_ids": [
+      "L39939214"
      ]
     },
     {
@@ -1120,39 +902,15 @@
      ]
     },
     {
-     "name": "静安公园",
-     "key": "P:CN-31:静安",
+     "name": "金山城市沙滩",
+     "key": "P:CN-31:金山城市沙滩",
      "n_cl": 1,
      "n_posts": 0,
      "hot": true,
      "social_only": false,
      "reason": "hot_below_min",
      "loc_ids": [
-      "L39939214"
-     ]
-    },
-    {
-     "name": "个人坐标点",
-     "key": "P:CN-31:个人坐标点",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80485344"
-     ]
-    },
-    {
-     "name": "个人坐标点",
-     "key": "P:CN-31:个人坐标点",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80485374"
+      "L39939546"
      ]
     },
     {
@@ -1168,100 +926,15 @@
      ]
     },
     {
-     "name": "个人坐标点",
-     "key": "P:CN-31:个人坐标点",
+     "name": "佘山月湖山庄, 上海市",
+     "key": "P:CN-31:佘山月湖山庄, 上海市",
      "n_cl": 1,
      "n_posts": 0,
      "hot": false,
      "social_only": false,
      "reason": "no_show_no_watch_below_min",
      "loc_ids": [
-      "L80485364"
-     ]
-    },
-    {
-     "name": "秀沿绿地",
-     "key": "P:CN-31:秀沿绿地",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L64488010"
-     ]
-    },
-    {
-     "name": "个人坐标点",
-     "key": "P:CN-31:个人坐标点",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80485311"
-     ]
-    },
-    {
-     "name": "个人坐标点",
-     "key": "P:CN-31:个人坐标点",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80485354"
-     ]
-    },
-    {
-     "name": "上海外滩",
-     "key": "P:CN-31:上海外滩",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L3639862"
-     ]
-    },
-    {
-     "name": "个人坐标点",
-     "key": "P:CN-31:个人坐标点",
-     "n_cl": 2,
-     "n_posts": 0,
-     "hot": false,
-     "social_only": false,
-     "reason": "no_show_no_watch_below_min",
-     "loc_ids": [
-      "L80485315",
-      "L80485340"
-     ]
-    },
-    {
-     "name": "浦东金海湿地公园",
-     "key": "P:CN-31:浦东金海",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L24022559"
-     ]
-    },
-    {
-     "name": "闵行体育公园",
-     "key": "P:CN-31:闵行体育",
-     "n_cl": 1,
-     "n_posts": 0,
-     "hot": true,
-     "social_only": false,
-     "reason": "hot_below_min",
-     "loc_ids": [
-      "L5189194"
+      "L79650034"
      ]
     },
     {
@@ -1277,15 +950,75 @@
      ]
     },
     {
-     "name": "星愿公园",
-     "key": "P:CN-31:星愿",
+     "name": "横沔公园",
+     "key": "P:CN-31:横沔",
      "n_cl": 1,
      "n_posts": 0,
      "hot": true,
      "social_only": false,
      "reason": "hot_below_min",
      "loc_ids": [
-      "L8379129"
+      "L57002582"
+     ]
+    },
+    {
+     "name": "闵行体育公园",
+     "key": "P:CN-31:闵行体育",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": true,
+     "social_only": false,
+     "reason": "hot_below_min",
+     "loc_ids": [
+      "L5189194"
+     ]
+    },
+    {
+     "name": "上海外滩",
+     "key": "P:CN-31:上海外滩",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": true,
+     "social_only": false,
+     "reason": "hot_below_min",
+     "loc_ids": [
+      "L3639862"
+     ]
+    },
+    {
+     "name": "秀沿绿地",
+     "key": "P:CN-31:秀沿绿地",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": false,
+     "social_only": false,
+     "reason": "no_show_no_watch_below_min",
+     "loc_ids": [
+      "L64488010"
+     ]
+    },
+    {
+     "name": "西岸梦中心",
+     "key": "P:CN-31:西岸梦中心",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": false,
+     "social_only": false,
+     "reason": "no_show_no_watch_below_min",
+     "loc_ids": [
+      "L75968886"
+     ]
+    },
+    {
+     "name": "浦东金海湿地公园",
+     "key": "P:CN-31:浦东金海",
+     "n_cl": 1,
+     "n_posts": 0,
+     "hot": true,
+     "social_only": false,
+     "reason": "hot_below_min",
+     "loc_ids": [
+      "L24022559"
      ]
     }
    ]
